@@ -1,0 +1,38 @@
+# Frontend dependencies and build output
+frontend/student-ui/node_modules/
+frontend/student-ui/dist/
+frontend/student-ui/dist-ssr/
+frontend/student-ui/*.local
+frontend/student-ui/logs/
+frontend/student-ui/npm-debug.log*
+frontend/student-ui/yarn-debug.log*
+frontend/student-ui/yarn-error.log*
+frontend/student-ui/pnpm-debug.log*
+frontend/student-ui/lerna-debug.log*
+
+# Editor and operating system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# .NET build output and local package cache
+backend/**/bin/
+backend/**/obj/
+backend/**/.nuget/
+
+# Local configuration and secrets
+**/appsettings.*.local.json
+**/secrets.json
+*.user
+*.suo
+
+# Logs and operating system files
+*.log
+npm-debug.log*
+Thumbs.db
